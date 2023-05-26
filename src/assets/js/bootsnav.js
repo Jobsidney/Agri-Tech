@@ -8,9 +8,9 @@
 // Last update : 2016-10-19
 //
 // ------------------------------------------------------------------------------ //
-
+import jQuery from "jquery";
 (function ($) {
-    "use strict";
+
     
     var bootsnav = {
         initialize: function() {
@@ -90,7 +90,7 @@
                 });
                 
                 var getName = $(".storage-name").html();
-                if( !getName == ""  ){
+                if( !getName === ""  ){
                     $( "ul.navbar-nav > li:contains('" + getName + "')" ).addClass("active");
                 }       
             } 
