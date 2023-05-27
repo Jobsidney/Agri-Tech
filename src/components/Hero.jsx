@@ -10,16 +10,16 @@ function Hero() {
         <div class="bannerFull bannerImage bg-cover shadow dark">
             <div class=" banner-style-one">
                 <div class="banner-thumb bg-cover shadow dark " style={{backgroundImage: `url(${background})`}}></div>
-                <div class="container">
-                    <div class="row align-center">
+                <div class="container bannerFull ">
+                    <div class="row align-center ">
                         <div class="col-xl-7">
-                            <div class="content">
-                                <h4>Original & Natural</h4>
-                                <h2><strong>Organic Agriculture</strong> Farming Products</h2>
+                            <div class="content bannerFull  d-flex flex-column justify-content-center " >
+                                <h4 style={{width:"fit-content"}}>Original & Natural</h4>
+                                <h2 style={{width:"fit-content"}}><strong>Organic Agriculture</strong> Farming Products</h2>
                                 <p>
                                     Dissuade ecstatic and properly saw entirely sir why laughter endeavor. In on my jointure horrible margaret suitable he followed.
                                 </p>
-                                <div class="hero">
+                                <div class="hero button" style={{width:"fit-content"}}>
                                     <a class="" href="about-us.html.htm">Discover More</a>
                                 </div>
                             </div>
