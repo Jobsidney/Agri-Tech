@@ -3524,7 +3524,7 @@
   position: static;
   width: auto;
 }
-@font-face {
+/* @font-face {
   font-family: "Font Awesome 5 Brands";
   font-style: normal;
   font-weight: normal;
@@ -3534,11 +3534,11 @@
     url(../fonts/fa-brands-400.woff) format("woff"),
     url(../fonts/fa-brands-400.ttf) format("truetype"),
     url(../fonts/fa-brands-400.woff) format("svg");
-}
+} */
 .fab {
   font-family: "Font Awesome 5 Brands";
 }
-@font-face {
+/* @font-face {
   font-family: "Font Awesome 5 Free";
   font-style: normal;
   font-weight: 400;
@@ -3548,7 +3548,7 @@
     url(../fonts/fa-regular-400.woff) format("woff"),
     url(../fonts/fa-regular-400.ttf) format("truetype"),
     url(../fonts/fa-brands-400.woff) format("svg");
-}
+} */
 .far {
   font-weight: 400;
 }
