@@ -59,6 +59,7 @@ function Contact() {
                 <div class="col-tact-stye-one col-lg-5 pl-60 pl-md-15 pl-xs-15">
                     <div class="contact-style-one-info">
                         <h2>
+
                             Contact 
                             <span>
                                 Information
