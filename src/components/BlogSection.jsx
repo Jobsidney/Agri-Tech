@@ -7,8 +7,8 @@ function BlogSection() {
             <div class="row">
                 <div class="col-lg-8 offset-lg-2">
                     <div class="site-heading text-center">
-                        <h5 class="sub-title">Awesome Gallery</h5>
-                        <h2 class="title">Gallery Of Our Products</h2>
+                        <h5 class="sub-title">Awesome News</h5>
+                        <h2 class="title">News Of Our Activities</h2>
                         <div class="devider"></div>
                     </div>
                 </div>
