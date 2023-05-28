@@ -113,6 +113,18 @@ Sidebar heading:  20px 'Manrope', sans-serif
 	margin: 0;
 	padding: 0;
 }
+::-webkit-scrollbar {
+	width: 10px;
+	height: 10px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+	background: rgb(7, 78, 31);
+  }
+  
+  ::-webkit-scrollbar-track {
+	background: rgba(40, 219, 94, 0.2);
+  }
 
 body,
 html {
@@ -6263,6 +6275,20 @@ li.project-feature-list h4 {
 	display: flex;
 	margin-top: 30px;
 }
+.scrolly::-webkit-scrollbar {
+	width: 10px;
+	height: 10px;
+  }
+  
+  .scrolly::-webkit-scrollbar-thumb {
+	background: transparent;
+	display: hidden;
+  }
+  
+  .scrolly::-webkit-scrollbar-track {
+	background: transparent;
+	display: hidden;
+  }
 
 .contact-style-one-info li i {
 	display: inline-block;
