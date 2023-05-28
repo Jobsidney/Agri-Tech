@@ -8,7 +8,7 @@ function Gallery() {
             <div class="col-lg-8 offset-lg-2">
                 <div class="site-heading text-center">
                     <h5 class="sub-title">Awesome Gallery</h5>
-                    <h2 class="title">Gallery Of Our Products</h2>
+                    <h2 class="title">Gallery Of Our Work</h2>
                     <div class="devider"></div>
                 </div>
             </div>
@@ -19,7 +19,7 @@ function Gallery() {
             <div class="col-xl-12">
                 <div class="carousel-stage-right carousel-style-one swiper">
             
-                    <div class="swiper-wrapper">
+                    <div class="d-flex flex-row overflow-scroll scrolly">
                        
                         <div class="swiper-slide">
                             <div class="gallery-style-one">
