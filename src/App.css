@@ -3553,7 +3553,7 @@ body,
   content: "";
   height: 50%;
   width: 100%;
-  background: #eff2f5;
+  background: white;
   z-index: -1;
 }
 
