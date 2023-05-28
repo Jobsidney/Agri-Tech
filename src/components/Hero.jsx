@@ -19,9 +19,10 @@ function Hero() {
                                 <p>
                                     Dissuade ecstatic and properly saw entirely sir why laughter endeavor. In on my jointure horrible margaret suitable he followed.
                                 </p>
-                                <div class="hero button" style={{width:"fit-content"}}>
+                                <div class="btn btn-theme btn-md radius animation " style={{width:"fit-content"}}>
                                     <a class="" href="about-us.html.htm">Discover More</a>
                                 </div>
+                               
                             </div>
                         </div>
                     </div>
