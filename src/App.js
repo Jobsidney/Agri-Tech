@@ -37,6 +37,7 @@ import Footer from './components/Footer';
 import Header from './components/Header';
 import About from './components/About';
 import WhyChoose from './components/WhyChoose';
+import Products from './components/Products';
 
 
 function App() {
@@ -47,6 +48,7 @@ function App() {
 <About/>
 <WhyChoose/>
 <Gallery/>
+<Products/>
 <Contact/>
 <BlogSection/>
 <Footer/>

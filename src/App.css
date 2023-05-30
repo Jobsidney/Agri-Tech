@@ -3801,7 +3801,7 @@ body,
     display: inline-block;
     height: 50px;
     width: 50px;
-    background: #f1cf69;
+    background: #017d3f;
     line-height: 50px;
     border-radius: 50%;
     position: absolute;
@@ -3810,10 +3810,11 @@ body,
     transform: translate(-50%, -10%);
     opacity: 0;
     box-shadow: 0 0 10px #cccccc;
+    color: #ffffff;
 }
 
 .green .our-product-area .item .thumb a {
-    background: #017d3f;
+    background: #017d3f !important;
     color: #ffffff;
 }
 
