@@ -38,19 +38,14 @@ import Header from './components/Header';
 import About from './components/About';
 import WhyChoose from './components/WhyChoose';
 import Products from './components/Products';
+import HomePage from './components/homepage/HomePage';
 
 
 function App() {
   return (
 <body>
 <Header/>
-<Hero/>
-<About/>
-<WhyChoose/>
-<Gallery/>
-<Products/>
-<Contact/>
-<BlogSection/>
+<HomePage/>
 <Footer/>
 
 </body>
