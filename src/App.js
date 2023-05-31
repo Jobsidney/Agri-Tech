@@ -39,13 +39,14 @@ import About from './components/About';
 import WhyChoose from './components/WhyChoose';
 import Products from './components/Products';
 import HomePage from './components/homepage/HomePage';
+import AboutPage from './components/about/AboutPage';
 
 
 function App() {
   return (
 <body>
 <Header/>
-<HomePage/>
+<AboutPage/>
 <Footer/>
 
 </body>
