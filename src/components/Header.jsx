@@ -13,7 +13,7 @@ function Header() {
                         </p>
                         <ul>
                             <li>
-                                <i class="fas fa-map-marker-alt"></i> California, TX 70240
+                                <i class="fas fa-map-marker-alt"></i> Nairobi, Karen banda lane
                             </li>
                             <li>
                                 <i class="fas fa-phone-alt"></i> +4733378901
@@ -76,7 +76,7 @@ function Header() {
                         <i class="fa fa-bars"></i>
                     </button>
                     <a class="navbar-brand" href="index.html.htm">
-                        <img src="assets/img/logo.png" class="logo" alt="Logo"/>
+                        <img src={require("../assets/img/1WARA/Green Circular Farm Organic Leaf Agriculture Farming Logo.png")} class="logo" alt="Logo"/>
                     </a>
                 </div>
                 
@@ -157,7 +157,7 @@ function Header() {
                                         </div>
                                         <div class="info">
                                             <p>Have any Questions?</p>
-                                            <h5><a href="mailto:info@crysta.com">info@agrul.com</a></h5>
+                                            <h5><a href="mailto:info@crysta.com">info@wara.com</a></h5>
                                         </div>
                                     </div>
                                 </li>
