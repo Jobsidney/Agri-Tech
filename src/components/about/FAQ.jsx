@@ -8,7 +8,7 @@ function FAQ() {
                 <div class="row align-center">
 
                     <div class="col-lg-4 thumb wow fadeInUp" data-wow-delay="550ms">
-                        <img src="assets/img/illustration/3.png" alt="Thumb"/>
+                        <img src={require("../../assets/img/shape/4.png")} alt="Thumb"/>
                     </div>
 
                     <div class="col-lg-7 offset-lg-1 wow fadeInRight">
