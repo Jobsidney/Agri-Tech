@@ -37,7 +37,7 @@ function Contact() {
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="form-group comments">
-                                        <textarea class="form-control" id="comments" name="comments" placeholder="Tell Us About Project *"></textarea>
+                                        <textarea class="form-control" id="message" name="message" placeholder="Tell  Us  Your  Message*"></textarea>
                                     </div>
                                 </div>
                             </div>
@@ -61,9 +61,9 @@ function Contact() {
                         <h2>
 
                             Contact 
-                            <span>
+                            <span className='imageBar px-2'> 
                                 Information
-                                <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 300 150" preserveaspectratio="none"><path d="M14.4,111.6c0,0,202.9-33.7,471.2,0c0,0-194-8.9-397.3,24.7c0,0,141.9-5.9,309.2,0" style={{animationPlayState: "running"}}></path></svg>
+                                {/* <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 130"><path d="M14.4,111.6c0,0,202.9-33.7,471.2,0c0,0-194-8.9-397.3,24.7c0,0,141.9-5.9,309.2,0" style={{animationPlayState: "running"}}></path></svg> */}
                             </span>
                         </h2>
                         <p>

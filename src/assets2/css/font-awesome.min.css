@@ -12805,18 +12805,19 @@
 .far {
   font-weight: 400;
 }
-/* @font-face {
+@font-face {
   font-family: "Font Awesome 5 Pro";
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url(../fonts/fa-solid-900.eot);
-  src: url(../fonts/fa-solid-900.eot?#iefix) format("embedded-opentype"),
-    url(../fonts/fa-solid-900.woff2) format("woff2"),
-    url(../fonts/fa-solid-900.woff) format("woff"),
-    url(../fonts/fa-solid-900.ttf) format("truetype"),
-    url(../fonts/fa-solid-900.svg#fontawesome) format("svg");
-} */
+  src: url(../fonts/fa-duotone-900.woff2);
+  src: url(../fonts/fa-solid-900.woff) ,
+     url(../fonts/fa-solid-900.woff2),
+    url(../fonts/fa-solid-900.woff),
+    url(../../assets/fonts/fa-solid-900.ttf),
+    url(../../assets/fonts/fa-brands-400.ttf); /**/
+    /*../fonts/fa-solid-900.ttf */
+}
 .fa,
 .fas {
   font-family: "Font Awesome 5 Pro";
