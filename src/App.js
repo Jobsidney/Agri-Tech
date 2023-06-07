@@ -35,18 +35,25 @@ import Contact from './components/Contact';
 import BlogSection from './components/BlogSection';
 import Footer from './components/Footer';
 import Header from './components/Header';
-import About from './components/About';
+import About from './pages/About';
 import WhyChoose from './components/WhyChoose';
 import Products from './components/Products';
-import HomePage from './components/homepage/HomePage';
-import AboutPage from './components/about/AboutPage';
+import HomePage from './components/home/HomePage';
+import AboutPage from './pages/AboutPage';
+import { Route, Routes } from 'react-router-dom';
+import ContactPage from './pages/ContactPage';
 
 
 function App() {
   return (
 <body>
 <Header/>
-<AboutPage/>
+<Routes>
+  <Route path='/' element={<HomePage/>}></Route>
+  <Route path='/aboutWara' element={<AboutPage/>}></Route>
+  <Route path='/contact' element={<ContactPage/>}></Route>
+</Routes>
+
 <Footer/>
 
 </body>
