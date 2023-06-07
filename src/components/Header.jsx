@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Header() {
   return (
@@ -90,24 +91,12 @@ function Header() {
                         </button>
                         
                         <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
-                            <li class="dropdown">
-                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Home</a>
-                                <ul class="dropdown-menu">
-                                    <li><a href="index.html.htm">Agriculture</a></li>
-                                    <li><a href="index-3.html.htm">Farm Shop</a></li>
-                                    <li><a href="index-2.html.htm">Organic Farm</a></li>
-                                </ul>
+                            <li class="">
+                                <Link to="/" class="dropdown-toggle" >Home</Link> 
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Pages</a>
-                                <ul class="dropdown-menu">
-                                    <li><a href="about-us.html.htm">About Us</a></li>
-                                    <li><a href="team.html.htm">Team</a></li>
-                                    <li><a href="team-details.html.htm">Team Details</a></li>
-                                    <li><a href="contact-us.html.htm">Contact Us</a></li>
-                                    <li><a href="faq.html.htm">Faq</a></li>
-                                    <li><a href="404.html.htm">Error Page</a></li>
-                                </ul>
+                            <li >
+                                <Link to="aboutWara" class="dropdown-toggle" data-toggle="dropdown">About-Wara</Link>
+                               
                             </li>
                             <li class="dropdown">
                                 <a href="project.html.htm" class="dropdown-toggle" data-toggle="dropdown">Projects</a>
@@ -135,13 +124,9 @@ function Header() {
                                     <li><a href="blog-single-with-sidebar.html.htm">Blog Single With Sidebar</a></li>
                                 </ul>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Shop</a>
-                                <ul class="dropdown-menu">
-                                    <li><a href="shop.html.htm">Shop</a></li>
-                                    <li><a href="shop-single.html.htm">Shop Single</a></li>
-                                    <li><a href="shop-single-thumb-only.html.htm">Shop Single Two</a></li>
-                                </ul>
+                            <li>
+                                <Link to="contact" class="dropdown-toggle" data-toggle="dropdown">Contact</Link>
+                                
                             </li>
                         </ul>
                     </div>
