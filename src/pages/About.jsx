@@ -25,7 +25,9 @@ function About() {
                     <div class="col-xl-7 col-lg-12">
                         <h2 class="heading">Agriculture For <br/> Future Development</h2>
                         <p>
-                            There are many variations of passages of ipsum available but the majority have suffered alteration in some form by injected humor or random word which don’t look even. Comparison new ham melancholy son themselves.
+                        Climate change is a real and present threat to African food security that is only set to get worse. Compounded with population growth, severe soil degradation across much of the continent, weak and disconnected markets, and limited access to up to date weather information, the situation could be very bleak. Better access to information through digital technology platforms however can help farmers to overcome some of these barriers to adaptation and growth.
+
+
                         </p>
                         <ul class="check-solid-list mt-20">
                             <li>Organic food contains more vitamins</li>
@@ -38,14 +40,14 @@ function About() {
                             <img src={require("../assets2/img/icon/1.svg").default} alt="Icon"/>
                             <h5><a href="#">Natural Farming</a></h5>
                             <p>
-                                Resolve parties but trying she shewing of moment.
+                                Farmers produce best organic produce 
                             </p>
                         </div>
                         <div class="top-product-item">
                             <img src={require("../assets2/img/icon/2.svg").default} alt="Icon"/>
                             <h5><a href="#">Quality Products</a></h5>
                             <p>
-                                Always parties but trying she shewing of moment.
+                                We ensure the buyer/vender gets the best products available on time from any farmer
                             </p>
                         </div>
                     </div>

@@ -18,7 +18,7 @@ function WhyChoose() {
                 </div>
                 <div class="col-lg-6 offset-lg-1">
                     <p>
-                        Everything melancholy uncommonly but solicitude inhabiting projection off. Connection stimulated estimating excellence an to impression. ladies she basket season age her uneasy saw. Discourse unwilling am no described. 
+                    We are Accurate and easy to use Farm Management Information Systems/Applications because  of its fundamental importance for a successful operational agricultural sector. Enabled farmers to sell their products faster to avoid wastage of food through.
                     </p>
                     <a class="btn circle  btn-theme secondary radius animation" href="#">View All <i class="fas fa-angle-right"></i></a>
                 </div>
